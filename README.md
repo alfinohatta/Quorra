@@ -1,4 +1,4 @@
-# Quorra: Enterprise Decision-Intelligence Platform
+# Quorra: Decision-Intelligence Platform
 
 [![Build Status](https://img.shields.io/badge/Build-Success-success?style=flat-square)](https://github.com/your-repo/quorra)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&style=flat-square)](https://developer.android.com/)
