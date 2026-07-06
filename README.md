@@ -1,4 +1,4 @@
-# 🟦 Quorra: Enterprise Decision-Intelligence Platform
+# Quorra: Enterprise Decision-Intelligence Platform
 
 [![Build Status](https://img.shields.io/badge/Build-Success-success?style=flat-square)](https://github.com/your-repo/quorra)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&style=flat-square)](https://developer.android.com/)
@@ -219,7 +219,7 @@ A: Data Confidence measures input signal health; Model Confidence measures predi
 3. Document all new DAOs in the `QuorraDao` interface.
 
 ### License
-Distributed under the **MIT License**. See `LICENSE` for more information.
+Distributed under the **License**. See `LICENSE` for more information.
 
 ---
 
@@ -227,6 +227,3 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 - **Human-on-the-Loop**: Never automate "Approved" status for items with `RiskLevel.HIGH`.
 - **Reasoning Requirement**: Always enforce the reasoning dialog for overrides to maintain ledger integrity.
 - **Early Warnings**: Use the high-importance notification channel for `UrgencyLevel.CRITICAL` alerts only.
-
----
-*Generated for the Quorra Startup Blueprint v1.0*
