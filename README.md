@@ -4,7 +4,6 @@
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&style=flat-square)](https://developer.android.com/)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin%202.1-7F52FF?logo=kotlin&style=flat-square)](https://kotlinlang.org/)
 [![Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose&style=flat-square)](https://developer.android.com/compose)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
 **Quorra** is a high-performance Decision-Intelligence (DI) platform for Android. It transforms complex, fragmented operational data into explainable, auditable, and trustworthy recommendations using a Human-on-the-Loop (HOTL) approach.
 
