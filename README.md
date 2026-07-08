@@ -178,7 +178,7 @@ ENABLE_CRITICAL_NOTIFICATIONS=true
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/alfinohatta/Quorra.git
+   git clone https://github.com/alfinohatta/quorra.git
    ```
 2. Open the project in Android Studio.
 3. Sync Gradle and ensure all dependencies are resolved.
